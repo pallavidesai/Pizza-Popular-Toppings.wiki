@@ -6,6 +6,7 @@
 ## Implementation details
 
 * Application is implemented using C# .Net 4.6
+* This is console application that writes the output to the terminal 
 
 ### Reading JSon Data:
 
